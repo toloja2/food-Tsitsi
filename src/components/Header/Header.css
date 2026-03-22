@@ -1,0 +1,11 @@
+.header{
+    margin-top: 58px;
+}
+
+.btn{
+    padding: 2px 4px;
+}
+
+.fadeI{
+    animation: fadeIn 6s;
+}

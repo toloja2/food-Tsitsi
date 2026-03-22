@@ -1,0 +1,22 @@
+
+.explore-menu{
+    margin: 15px;
+}
+
+.explore-menu-list {
+    margin: 20px 0px;
+}
+
+.explore-menu-list::-webkit-scrollbar{
+    display: none;
+}
+
+hr{
+    margin: 10px 0px;
+    margin-bottom: 20px;
+    
+}
+
+.active{
+    padding:2px ;
+}

@@ -1,0 +1,8 @@
+.footer{
+    padding: 30px 8vw;
+    margin-top: 50px;
+}
+
+li, img{
+    cursor: pointer;
+}
